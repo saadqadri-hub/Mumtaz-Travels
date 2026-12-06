@@ -1,0 +1,6 @@
+{
+  "name": "FleetPulse Travels",
+  "description": "Bilingual fleet profit ledger, 50/50 driver split calculator, per-vehicle maintenance tracker, and live GPS command center.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
